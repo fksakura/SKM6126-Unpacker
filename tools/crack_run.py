@@ -177,8 +177,8 @@ def main():
                 print("[*] inject:", (r.stdout or "").strip() or r.returncode)
                 injected = True
 
-        if injected and (os.path.exists(result) or os.path.exists(hr_log)):
-            time.sleep(2)
+        if injected and (os.path.exists(result) or os.path.exists(result + ".err")):
+            time.sleep(1)
             if os.path.exists(result):
                 txt = open(result, encoding="utf-8", errors="replace").read()
                 print("\n===== result =====")
@@ -188,8 +188,8 @@ def main():
                     return 2
                 print("[+] done: .bus written, models decrypted, gate images made")
             else:
-                print("[!] no dump_out.txt; stub log:")
-                print(open(hr_log, encoding="utf-8", errors="replace").read())
+                print("[!] Dumper failed, log:")
+                print(open(result + ".err", encoding="utf-8", errors="replace").read())
                 return 2
             if not a.keep:
                 subprocess.run(["taskkill", "/F", "/PID", str(pid)], capture_output=True)
