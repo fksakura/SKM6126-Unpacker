@@ -50,6 +50,10 @@ echo [*] building Dumper.dll
 "%CSC%" /nologo /target:library /optimize+ /out:"%BIN%\Dumper.dll" /r:System.Windows.Forms.dll "%SRC%\Dumper.cs"
 if errorlevel 1 exit /b 1
 
+echo [*] building Unpack.exe
+"%CSC%" /nologo /target:exe /platform:x86 /optimize+ /out:"%BIN%\Unpack.exe" "%SRC%\Unpack.cs"
+if errorlevel 1 exit /b 1
+
 echo.
 echo [+] done. output in "%BIN%"
 dir /b "%BIN%"

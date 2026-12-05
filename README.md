@@ -58,12 +58,36 @@ activator.exe  ──inject──>  stub.dll  ──CLR──>  Dumper.dll
 
 ## 用法
 
+### 点开即用（推荐）
+
+从 [Releases](https://github.com/fksakura/SKM6126-Unpacker/releases) 下载
+`SKM6126-Unpacker-v1.0.0-win-x86.zip`，解压到任意目录，然后：
+
 1. 先跑「扩展版安装程序」，装到你的 OMSI 2 根目录（含 `Vehicles\`、`Script System\` 的那一层）
-2. 把本项目的 `bin\` 和激活程序放到同一个目录
+2. 把激活程序（`*激活*.exe`）放到解压出来的文件夹里
+3. 双击 `Unpack.exe`，按提示确认 OMSI 根目录
+
+不需要编译，不需要 Python，不需要 Visual Studio。整个包 143 KB。
+
+也可以带参数直接跑：
+
+```bat
+Unpack.exe "E:\你的OMSI根目录"
+Unpack.exe "E:\你的OMSI根目录" --activator "D:\路径\激活程序.exe"
+```
+
+> **杀软会把 `Unpack.exe` / `inject.exe` 标成 HackTool 一类。** 它们用
+> `CreateRemoteThread` + `LoadLibraryW` 做 DLL 注入，这是所有进程注入工具的
+> 共同特征，不是打包失误。跑之前给文件夹加一次排除项即可。
+
+### 从源码跑（需要 Python）
+
+1. 先跑「扩展版安装程序」，装到你的 OMSI 2 根目录（含 `Vehicles\`、`Script System\` 的那一层）
+2. `build.cmd` 编译
 3. 执行：
 
 ```bat
-python tools\crack_run.py "E:\你的OMSI根目录"
+python tools\crack_run.py --root "E:\你的OMSI根目录"
 ```
 
 脚本会：启动激活程序 → 自动填「请选择OMSI主程序」对话框 → 等主界面出现 → 注入 → 等 `dump_out.txt` → 关掉激活程序 → 打印结果。
