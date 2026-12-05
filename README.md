@@ -4,6 +4,15 @@
 
 > Unpacks the SKM6126 OMSI 2 bus pack straight out of its offline activator (a Themida-packed .NET app), skipping the RSA registration gate entirely.
 
+**This repository contains no copyrighted game assets.** It ships source code
+only — no `.bus`, no `.o3d`, no textures, no audio, no prebuilt binaries. What it
+documents is an interoperability procedure: how the activator writes out files
+it already carries, so that an owner of the pack can run it on their own machine.
+Any vehicle content stays with its author.
+
+**本仓库不含任何受版权保护的车辆资源**，只有源码。这里记录的是互操作流程——
+激活器如何把自身携带的文件写到磁盘，供车包持有者在本机使用。
+
 ---
 
 ## 背景
