@@ -1,0 +1,21 @@
+# build output
+bin/
+build/
+
+# runtime logs
+dump_out.txt
+dump_out.txt.err
+result.txt
+stub_hr.txt
+*.lock
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.vs/
+.vscode/
+*.user
+*.suo
