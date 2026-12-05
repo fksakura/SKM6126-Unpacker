@@ -129,11 +129,11 @@ build.cmd
 
 ## License
 
-GNU General Public License v3.0 or later（GPL-3.0-or-later），全文见 `LICENSE`。
+**Public domain / Unlicense** — 全文见 `LICENSE`。
 
-This program is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version. It is distributed in the hope that it will be useful, but **WITHOUT ANY
-WARRANTY**; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
-A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+本仓库的代码不主张任何版权：作者把全部著作权利益奉献给公有领域，任何人都可以
+任意使用、修改、分发，不需要署名，也没有任何附加义务。
+
+This is free and unencumbered software released into the public domain. Anyone
+is free to copy, modify, publish, use, compile, sell, or distribute it, in source
+or binary form, for any purpose. It comes **AS IS**, without warranty of any kind.
